@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Research data
+data/
+storage/
+.pytest_cache/
+
+# System files
+.DS_Store
+cloudflared-linux-amd64.deb
