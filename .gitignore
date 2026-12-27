@@ -12,3 +12,4 @@ storage/
 # System files
 .DS_Store
 cloudflared-linux-amd64.deb
+/ResearchPilot/
